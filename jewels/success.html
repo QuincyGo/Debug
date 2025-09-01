@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Order Confirmed • Aurum &amp; Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script defer src="assets/js/app.js"></script>
+  <link rel="icon" href="data:,">
+</head>
+<body data-page="success">
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">Aurum &amp; Co.</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="cart.html" class="cart-link">Cart <span class="cart-badge" id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding:32px 0 56px;">
+    <h1>Thank you for your order</h1>
+    <p class="muted" id="success-copy">Your payment was successful.</p>
+    <div class="order-card" id="order-details" style="margin-top:16px;"></div>
+    <div style="margin-top:16px;">
+      <a class="btn" href="index.html">Continue shopping</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Aurum &amp; Co. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    (function(){
+      const data = sessionStorage.getItem('jewels_last_order');
+      const order = data ? JSON.parse(data) : null;
+      const details = document.getElementById('order-details');
+      const copy = document.getElementById('success-copy');
+      if (!order) {
+        details.textContent = 'No order details found.';
+        return;
+      }
+      copy.textContent = `Payment captured. Order ${order.orderId}.`;
+      details.innerHTML = `
+        <div><strong>Name</strong>: ${order.customer?.fullName || ''}</div>
+        <div><strong>Email</strong>: ${order.customer?.email || ''}</div>
+        <div><strong>Total</strong>: ${order.totalFormatted}</div>
+      `;
+    })();
+  </script>
+</body>
+</html>
