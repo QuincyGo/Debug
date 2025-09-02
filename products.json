@@ -1,0 +1,243 @@
+[
+  {
+    "id": "ring-001",
+    "name": "Aurelius Signet Ring",
+    "category": "rings",
+    "description": "A bold signet ring with a polished face and subtle beveled edges for a timeless statement.",
+    "price": 129.0,
+    "image": "https://images.unsplash.com/photo-1603575448761-845f579c6f86?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["7", "8", "9", "10", "11", "12"],
+      "materials": ["Stainless Steel", "Black Steel", "Gold Plated"]
+    }
+  },
+  {
+    "id": "ring-002",
+    "name": "Roman Laurel Ring",
+    "category": "rings",
+    "description": "Engraved laurel motif ring inspired by Roman triumphs with a comfort-fit interior.",
+    "price": 89.0,
+    "image": "https://images.unsplash.com/photo-1617038260897-b0fd6bbf2e52?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["7", "8", "9", "10", "11", "12"],
+      "materials": ["Stainless Steel", "Antique Silver", "Gold Plated"]
+    }
+  },
+  {
+    "id": "ring-003",
+    "name": "Onyx Crest Ring",
+    "category": "rings",
+    "description": "Matte black onyx inlay set in a low-profile bezel, refined yet resilient.",
+    "price": 149.0,
+    "image": "https://images.unsplash.com/photo-1543294001-f7cd5d7fb516?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["7", "8", "9", "10", "11"],
+      "materials": ["Black Steel", "Brushed Steel", "Gold Plated"]
+    }
+  },
+  {
+    "id": "ring-004",
+    "name": "Minimal Band",
+    "category": "rings",
+    "description": "Ultra-slim band with a satin finish for everyday wear and effortless style.",
+    "price": 59.0,
+    "image": "https://images.unsplash.com/photo-1604668915840-580c30026e5d?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["6", "7", "8", "9", "10", "11", "12"],
+      "materials": ["Stainless Steel", "Black Steel"]
+    }
+  },
+  {
+    "id": "ring-005",
+    "name": "Hammered Heritage Ring",
+    "category": "rings",
+    "description": "Hand-hammered texture ring with a subtle shine—modern craft meets classic form.",
+    "price": 99.0,
+    "image": "https://images.unsplash.com/photo-1599643479361-95a5f76a6ee1?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["7", "8", "9", "10", "11", "12"],
+      "materials": ["Stainless Steel", "Aged Silver", "Gold Plated"]
+    }
+  },
+  {
+    "id": "bracelet-001",
+    "name": "Titan Chain Bracelet",
+    "category": "bracelets",
+    "description": "Solid curb chain with custom clasp—substantial yet sleek.",
+    "price": 119.0,
+    "image": "https://images.unsplash.com/photo-1617038261027-1e3e3a9e83a4?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["7.5in", "8in", "8.5in"],
+      "materials": ["Stainless Steel", "Black Steel", "Gold Plated"]
+    }
+  },
+  {
+    "id": "bracelet-002",
+    "name": "Leather Wrap Bracelet",
+    "category": "bracelets",
+    "description": "Full-grain leather wrap with steel clasp; patinas beautifully over time.",
+    "price": 79.0,
+    "image": "https://images.unsplash.com/photo-1543294005-2b2b026b02ad?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["S", "M", "L"],
+      "materials": ["Black Leather", "Brown Leather"]
+    }
+  },
+  {
+    "id": "bracelet-003",
+    "name": "Obsidian Bead Bracelet",
+    "category": "bracelets",
+    "description": "8mm obsidian beads strung on reinforced elastic with steel spacer.",
+    "price": 49.0,
+    "image": "https://images.unsplash.com/photo-1543294003-1bfbd6567720?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["S", "M", "L"],
+      "materials": ["Matte Black", "Polished Black"]
+    }
+  },
+  {
+    "id": "bracelet-004",
+    "name": "Sleek Link Bracelet",
+    "category": "bracelets",
+    "description": "Brushed steel links with beveled edges—refined and durable.",
+    "price": 139.0,
+    "image": "https://images.unsplash.com/photo-1543294008-8e5d2c1d2ff3?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["7in", "7.5in", "8in", "8.5in"],
+      "materials": ["Brushed Steel", "Black Steel"]
+    }
+  },
+  {
+    "id": "necklace-001",
+    "name": "Compass Pendant Necklace",
+    "category": "necklaces",
+    "description": "Directional compass pendant on a fine box chain—adventure-ready elegance.",
+    "price": 109.0,
+    "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["20in", "22in", "24in"],
+      "materials": ["Stainless Steel", "Black Steel", "Gold Plated"]
+    }
+  },
+  {
+    "id": "necklace-002",
+    "name": "Bar Pendant Necklace",
+    "category": "necklaces",
+    "description": "Minimal bar pendant with polished finish; engravable surface.",
+    "price": 89.0,
+    "image": "https://images.unsplash.com/photo-1520975931170-411a4266d0d3?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["20in", "22in", "24in"],
+      "materials": ["Brushed Steel", "Gold Plated"]
+    }
+  },
+  {
+    "id": "necklace-003",
+    "name": "Dog Tag Duo Necklace",
+    "category": "necklaces",
+    "description": "Dual dog tag design with matte and gloss finishes for layered depth.",
+    "price": 129.0,
+    "image": "https://images.unsplash.com/photo-1552849711-1d1d5d2edda0?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["22in", "24in", "26in"],
+      "materials": ["Stainless Steel", "Black Steel"]
+    }
+  },
+  {
+    "id": "necklace-004",
+    "name": "Figaro Chain Necklace",
+    "category": "necklaces",
+    "description": "Classic Figaro chain with balanced weight and refined drape.",
+    "price": 99.0,
+    "image": "https://images.unsplash.com/photo-1603570419984-5f7f2e938a4d?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["20in", "22in", "24in"],
+      "materials": ["Stainless Steel", "Gold Plated"]
+    }
+  },
+  {
+    "id": "cuff-001",
+    "name": "Monarch Cufflinks",
+    "category": "cufflinks",
+    "description": "Square cufflinks with engraved crest and subtle knurling.",
+    "price": 119.0,
+    "image": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": [],
+      "materials": ["Stainless Steel", "Black Steel", "Gold Plated"]
+    }
+  },
+  {
+    "id": "cuff-002",
+    "name": "Obelisk Cufflinks",
+    "category": "cufflinks",
+    "description": "Tall rectangular bar cufflinks with mirror polish for formal impact.",
+    "price": 99.0,
+    "image": "https://images.unsplash.com/photo-1459257868276-5e65389e2722?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": [],
+      "materials": ["Brushed Steel", "Gold Plated"]
+    }
+  },
+  {
+    "id": "cuff-003",
+    "name": "Onyx Round Cufflinks",
+    "category": "cufflinks",
+    "description": "Round cufflinks with onyx cabochon—understated luxury.",
+    "price": 129.0,
+    "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": [],
+      "materials": ["Stainless Steel", "Black Steel"]
+    }
+  },
+  {
+    "id": "watch-001",
+    "name": "Imperial Automatic Watch",
+    "category": "watches",
+    "description": "Automatic movement with exhibition caseback and sapphire crystal.",
+    "price": 499.0,
+    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6f?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["40mm", "42mm"],
+      "materials": ["Steel Bracelet", "Black Leather", "Gold Plated"]
+    }
+  },
+  {
+    "id": "watch-002",
+    "name": "Noir Chronograph Watch",
+    "category": "watches",
+    "description": "Three-register chronograph with matte black dial and luminous markers.",
+    "price": 449.0,
+    "image": "https://images.unsplash.com/photo-1518544801976-3e7e1fdafaa5?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["40mm", "42mm"],
+      "materials": ["Black Steel Bracelet", "Black Leather"]
+    }
+  },
+  {
+    "id": "watch-003",
+    "name": "Classic Dress Watch",
+    "category": "watches",
+    "description": "Ultra-thin case with lacquer dial—clean lines for formal wear.",
+    "price": 349.0,
+    "image": "https://images.unsplash.com/photo-1516116216624-53e697fedbe2?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["38mm", "40mm"],
+      "materials": ["Brown Leather", "Black Leather", "Steel Mesh"]
+    }
+  },
+  {
+    "id": "watch-004",
+    "name": "Field Watch",
+    "category": "watches",
+    "description": "Rugged field watch with 100m water resistance and canvas strap.",
+    "price": 279.0,
+    "image": "https://images.unsplash.com/photo-1526045478516-99145907023c?q=80&w=1400&auto=format&fit=crop",
+    "variants": {
+      "sizes": ["38mm", "40mm", "42mm"],
+      "materials": ["Green Canvas", "Black Canvas", "Steel Bracelet"]
+    }
+  }
+]
+
